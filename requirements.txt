@@ -1,0 +1,7 @@
+ragas
+langchain-google-genai
+sentence-transformers
+datasets
+python-dotenv
+rouge-score
+sacrebleu
